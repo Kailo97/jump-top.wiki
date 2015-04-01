@@ -12,5 +12,9 @@ sm_top — inform about need use sm_jt or sm_jumptop for see top.
 
 sm_ljtop — the same as sm_top.
 
+sm_record [<name>] — show player record, if player not stated — show your records.
+
+sm_rec [<name>] — the same as sm_record.
+
 #Admin Console Commands
-sm_jtclear [all] — open menu with choice record in top for delete. Or use [all] for clear all records.
+sm_jtclear — open menu with choice record in top for delete.
