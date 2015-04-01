@@ -12,7 +12,7 @@ sm_top — inform about need use sm_jt or sm_jumptop for see top.
 
 sm_ljtop — the same as sm_top.
 
-sm_record [\<name>] — show player record, if player not stated — show your records.
+sm_record [\<name>] — show player records, if player not stated — show your records.
 
 sm_rec [\<name>] — the same as sm_record.
 
