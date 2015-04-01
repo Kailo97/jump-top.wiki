@@ -4,7 +4,7 @@ Welcome to the jump-top wiki!
 jumptop_confname "" — config name for SQL connect. If not stated — default.
 
 # Console Commands
-sm_jumptop — Show top.
+sm_jumptop — Show 10 the best jumps in jump type.
 
 sm_jt — the same as sm_jumptop. 
 
